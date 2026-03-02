@@ -673,7 +673,7 @@ The `execExpr` function takes an expression, represented as a Nano AST of type `
 
 ```haskell
 >>> execExpr (EBin Plus (EInt 1) (EInt 2))
-1
+3
 ```
 
 ### `parse`
